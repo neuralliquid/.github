@@ -1,29 +1,27 @@
-<div align=\ center\>
+<div align="center">
 
 # NeuralLiquid
 
-**Enterprise Agent Platforms & Quantitative Intelligence**
-
-[![Website](https://img.shields.io/badge/website-neuralliquid.ai-blue)](https://neuralliquid.ai)
-[![Infrastructure](https://img.shields.io/badge/infrastructure-celladore-orange)](https://celladoresystems.com)
+**Agent platforms and quantitative intelligence**
 
 </div>
 
 ## Overview
 
-NeuralLiquid builds sovereign enterprise AI platforms, quant reasoning systems, and communication analysis engines. Powered by the [Celladore](https://github.com/celladore) multi-agent infrastructure stack and incubated at [Phoenix VC](https://phoenixvc.tech).
+NeuralLiquid builds software for portfolio risk, conversation analysis and estate management. It is built on the [Celladore](https://github.com/celladore) agent infrastructure and incubated at [Phoenix VC](https://phoenixvc.tech).
 
-## Core Projects
+## Projects
 
-| Project | Focus | Status |
-|---|---|---|
-| [**cognitive-mesh**](https://github.com/neuralliquid/cognitive-mesh) | Enterprise agent/LLM platform with RBAC, audit logs, and sovereign Azure OpenAI routing | Production |
-| [**convolens**](https://github.com/neuralliquid/convolens) | Multi-modal WhatsApp & chat intelligence analyzer | Public |
-| [**house-of-veritas**](https://github.com/neuralliquid/house-of-veritas) | Multi-persona estate management & compliance coordination platform | Public |
-| [**veritasvault**](https://github.com/neuralliquid/veritasvault) | Institutional DeFi analytics and automated market monitoring | Public |
+| Project | What it does |
+|---|---|
+| [**VeritasVault**](https://www.veritasvault.net) | Portfolio, allocation and risk analytics for digital assets. Private alpha, by invitation. |
+| **ConvoLens** | Summaries and insights from uploaded chat exports. |
+| **House of Veritas** | Estate management: documents, e-signatures, payroll and compliance. |
 
-## Ecosystem Links
+The source for these projects is private.
 
-- **[Celladore](https://github.com/celladore)** ([celladoresystems.com](https://celladoresystems.com)) — Deterministic agent orchestration, task leases, and model gateways.
-- **[Phoenix VC](https://github.com/phoenixvc)** ([phoenixvc.tech](https://phoenixvc.tech)) — Venture studio & AI systems laboratory.
-- **[Nexamesh](https://github.com/nexamesh)** ([nexamesh.ai](https://nexamesh.ai)) — Counter-UAS defense simulation.
+## Links
+
+- [Celladore](https://github.com/celladore) ([celladoresystems.com](https://celladoresystems.com)): agent orchestration and model gateways.
+- [Phoenix VC](https://github.com/phoenixvc) ([phoenixvc.tech](https://phoenixvc.tech)): venture studio and AI systems lab.
+- [NexaMesh](https://github.com/nexamesh): counter-UAS defence simulation.
